@@ -1,0 +1,7 @@
+## 23.Slice and extract a portion of a numpy array
+
+import numpy as np
+
+array_1 = np.array([1,2,3,4,5,6,7,8,9])
+
+print(array_1[2:7])
